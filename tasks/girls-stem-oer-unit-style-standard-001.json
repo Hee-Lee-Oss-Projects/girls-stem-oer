@@ -1,0 +1,30 @@
+{
+  "id": "girls-stem-oer-unit-style-standard-001",
+  "title": "Unit style + inclusion + sourcing standard",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Consistent, inclusive, source-cited units keep the collection trustworthy.",
+  "objective": "Define the unit structure (objectives, sequence, activity, attribution) plus inclusion and sourcing rules.",
+  "acceptanceCriteria": [
+    "Defines unit structure and attribution rules",
+    "States inclusion/non-stereotyping requirements",
+    "Requires building on named OER",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/girls-stem-oer-unit-style-standard-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

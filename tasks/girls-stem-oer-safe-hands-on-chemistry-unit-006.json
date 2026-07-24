@@ -1,0 +1,30 @@
+{
+  "id": "girls-stem-oer-safe-hands-on-chemistry-unit-006",
+  "title": "Safe hands-on chemistry unit",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Girls face participation gaps in STEM; an inclusive, low-cost, OER-based unit on safe hands-on chemistry unit lowers the barrier.",
+  "objective": "Write a classroom-ready middle-school unit for safe hands-on chemistry unit: objectives, a lesson sequence, a low/no-cost activity, and inclusive examples, built on OER.",
+  "acceptanceCriteria": [
+    "Objectives, a lesson sequence, and a low/no-cost hands-on activity",
+    "Inclusive, non-stereotyping framing and examples",
+    "Built on and attributing named OER",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/girls-stem-oer-safe-hands-on-chemistry-unit-006.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

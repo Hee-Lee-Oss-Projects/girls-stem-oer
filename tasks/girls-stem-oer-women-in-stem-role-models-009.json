@@ -1,0 +1,30 @@
+{
+  "id": "girls-stem-oer-women-in-stem-role-models-009",
+  "title": "Women in STEM role-model profiles",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Representation supports belonging and aspiration.",
+  "objective": "Write 6 short, accurate, classroom-appropriate profiles of women across STEM fields and regions, each with impact and a discussion prompt, from public sources.",
+  "acceptanceCriteria": [
+    "6 profiles spanning multiple fields and regions, 150-250 words each",
+    "Each cites a reliable public source; avoids stereotyping",
+    "One discussion prompt per profile",
+    "CC-BY-4.0 header + attributions"
+  ],
+  "output": "deliverables/girls-stem-oer-women-in-stem-role-models-009.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

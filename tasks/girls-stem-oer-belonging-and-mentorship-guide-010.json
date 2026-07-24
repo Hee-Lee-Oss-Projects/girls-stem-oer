@@ -1,0 +1,30 @@
+{
+  "id": "girls-stem-oer-belonging-and-mentorship-guide-010",
+  "title": "Belonging and mentorship guide for educators",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Inclusive teaching practices help retain girls in STEM.",
+  "objective": "Write an evidence-informed guide for educators on inclusive practices and light-touch mentorship that support girls' participation in STEM, citing sources.",
+  "acceptanceCriteria": [
+    "Concrete, classroom-usable inclusive practices",
+    "Cites education research/authoritative sources",
+    "Non-prescriptive, respectful framing",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/girls-stem-oer-belonging-and-mentorship-guide-010.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
