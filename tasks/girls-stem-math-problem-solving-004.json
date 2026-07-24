@@ -1,0 +1,36 @@
+{
+  "id": "girls-stem-math-problem-solving-004",
+  "title": "Math problem-solving unit (real-world contexts)",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Engaging real-world math builds confidence; an OER-based inclusive unit helps close gaps.",
+  "objective": "Write a middle-school math problem-solving unit using real-world inclusive contexts, with worked examples, practice problems, and answer keys, built on OER.",
+  "acceptanceCriteria": [
+    "Objectives, 2-3 worked examples, 8-10 practice problems with a correct answer key",
+    "Real-world, inclusive contexts",
+    "Built on and attributing named OER",
+    "Answer key correct and complete",
+    "CC-BY-4.0 header"
+  ],
+  "resources": [
+    "OpenStax",
+    "CK-12",
+    "PhET (descriptions)"
+  ],
+  "output": "units/math-problem-solving.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

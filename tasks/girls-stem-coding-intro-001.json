@@ -1,0 +1,36 @@
+{
+  "id": "girls-stem-coding-intro-001",
+  "title": "Intro-to-coding unit (unplugged + first programs)",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Girls face participation gaps in computing; an inclusive, low-cost intro unit built on OER lowers the barrier.",
+  "objective": "Write a classroom-ready middle-school intro to coding unit that starts unplugged and progresses to first small programs, using only free tools and inclusive examples.",
+  "acceptanceCriteria": [
+    "Includes objectives, a 3-5 lesson sequence, one unplugged activity, and one first-program activity with a free tool",
+    "Uses inclusive, non-stereotyping examples",
+    "All materials are free/no-cost",
+    "Cites the OER it builds on with attribution",
+    "CC-BY-4.0 header"
+  ],
+  "resources": [
+    "OpenStax",
+    "CK-12",
+    "PhET (descriptions)"
+  ],
+  "output": "units/intro-to-coding.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "girls-stem-physics-activity-002",
+  "title": "Low-cost hands-on physics activity set",
+  "project": "girls-stem-oer",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "education",
+    "stem",
+    "equity"
+  ],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Hands-on science boosts engagement but often needs equipment; low-cost activities widen access.",
+  "objective": "Write a set of 3 hands-on middle-school physics activities using only household/low-cost materials, with steps and the concept each teaches.",
+  "acceptanceCriteria": [
+    "3 activities, each with low/no-cost materials, steps, the concept taught, and a safety note",
+    "Age-appropriate and inclusive",
+    "Each maps to a named physics concept",
+    "Cites supporting OER where relevant",
+    "CC-BY-4.0 header"
+  ],
+  "resources": [
+    "OpenStax",
+    "CK-12",
+    "PhET (descriptions)"
+  ],
+  "output": "units/physics-activities.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
